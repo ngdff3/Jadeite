@@ -5,6 +5,9 @@ dependencyResolutionManagement {
         create("deps") {
             from(files("./gradle/deps.versions.toml"))
         }
+        create("libs") {
+            from(files("../../gradle/libs.versions.toml"))
+        }
     }
 }
 
@@ -25,7 +28,7 @@ pluginManagement {
             name = "GTNH Maven"
             url = uri("https://nexus.gtnewhorizons.com/repository/public/")
             mavenContent {
-                includeGroupByRegex("com\.gtnewhorizons\..+")
+                includeGroupByRegex("com\\.gtnewhorizons\\..+")
                 includeGroup("com.gtnewhorizons")
             }
         }

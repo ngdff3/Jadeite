@@ -6,9 +6,9 @@ dataFixerUpper = "10.0.21"
 lombok = "1.18.46"
 
 hei = "4.32.0"
-codeChickenLib = "3.2.3.358"
-gregtech = "2.8.10-beta"
-ae2uel = "v0.56.4"
+codeChickenLib = "2779848"
+gregtech = "5519022"
+ae2uel = "5147702"
 
 [libraries]
 annotations = { module = "org.jetbrains:annotations", version.ref = "annotations" }
@@ -18,6 +18,6 @@ dataFixerUpper = { module = "com.mojang:datafixerupper", version.ref = "dataFixe
 lombok = { module = "org.projectlombok:lombok", version.ref = "lombok" }
 
 hei = { module = "mezz:jei", version.ref = "hei" }
-codeChickenLib = { module = "codechicken:codechickenlib", version.ref = "codeChickenLib" }
-gregtech = { module = "gregtech:gregtech", version.ref = "gregtech" }
-ae2uel = { module = "appeng:ae2-uel", version.ref = "ae2uel" }
+codeChickenLib = { module = "curse.maven:codechickenlib-242818", version.ref = "codeChickenLib" }
+gregtech = { module = "curse.maven:gregtech-ce-unofficial-557242", version.ref = "gregtech" }
+ae2uel = { module = "curse.maven:ae2-uel-570458", version.ref = "ae2uel" }

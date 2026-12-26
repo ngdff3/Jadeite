@@ -47,8 +47,8 @@ repositories {
     }
 
     maven {
-        name = "GTCEu Maven"
-        url = uri("https://maven.gtceu.com")
+        name = "Minecraft Libraries"
+        url = uri("https://libraries.minecraft.net")
     }
 
     mavenCentral()
