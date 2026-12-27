@@ -45,7 +45,7 @@ import snownee.jade.compat.top.TheOneProbeImpl;
 public class TopShim {
 	public static final String MODID = "theoneprobe";
 	public static final String NAME = "Jade TOP Compatibility";
-	public static final String VERSION = "1.0.0";
+	public static final String VERSION = "1.4.29";
 
 	private static final String GET_THE_ONE_PROBE = "getTheOneProbe";
 
