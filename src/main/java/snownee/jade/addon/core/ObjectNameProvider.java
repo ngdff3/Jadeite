@@ -119,6 +119,8 @@ public abstract class ObjectNameProvider implements IToggleableProvider {
 					ItemStack pick = accessor.getPickedResult();
 					if (!pick.isEmpty()) {
 						name = new TextComponentString(pick.getDisplayName());
+					} else if (JadeUI.hasTranslation(key + ".name")) {
+						name = new TextComponentTranslation(key + ".name");
 					} else {
 						name = new TextComponentString(key);
 					}
