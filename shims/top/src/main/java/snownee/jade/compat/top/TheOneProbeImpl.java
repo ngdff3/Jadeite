@@ -15,6 +15,7 @@ import mcjty.theoneprobe.api.IProbeConfigProvider;
 import mcjty.theoneprobe.api.IProbeInfoEntityProvider;
 import mcjty.theoneprobe.api.IProbeInfoProvider;
 import mcjty.theoneprobe.api.ITheOneProbe;
+import mcjty.theoneprobe.apiimpl.ProbeConfig;
 import snownee.jade.shim.top.TopShim;
 
 /**
@@ -69,8 +70,7 @@ public class TheOneProbeImpl implements ITheOneProbe {
 
 	@Override
 	public IProbeConfig createProbeConfig() {
-		warnUnsupported("createProbeConfig()");
-		return null;
+		return new ProbeConfig();
 	}
 
 	@Override
